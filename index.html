@@ -1,0 +1,136 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#10100f">
+  <meta name="description" content="사라진 것들이 남긴 흔적을 읽는 디지털 전시.">
+  <title>잔향 — 사라진 것들의 전시</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Noto+Serif+KR:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="grain" aria-hidden="true"></div>
+  <header class="topbar">
+    <a class="wordmark" href="#top" aria-label="잔향 처음으로">잔향<span> / AFTERIMAGE</span></a>
+    <nav aria-label="주요 메뉴">
+      <a href="#exhibition">전시</a>
+      <a href="#essay">문장</a>
+      <a href="#about">기록</a>
+    </nav>
+    <button class="sound-toggle" id="soundToggle" aria-pressed="false" title="환경음 켜기">
+      <span class="sound-dot"></span><span id="soundLabel">SOUND OFF</span>
+    </button>
+  </header>
+
+  <main id="top">
+    <section class="hero">
+      <div class="hero-meta mono"><span>독립 디지털 전시 · 001</span><span>2026 — 무기한</span></div>
+      <div class="hero-center">
+        <p class="eyebrow">A STUDY OF WHAT REMAINS</p>
+        <h1>사라진 것은<br><em>어디에</em> 남는가.</h1>
+        <p class="hero-copy">우리는 부재를 빈자리라고 부른다.<br>그러나 어떤 빈자리는, 사물보다 오래 머문다.</p>
+        <a class="enter-link" href="#exhibition"><span>전시 안으로</span><b>↓</b></a>
+      </div>
+      <div class="hero-index mono"><span>37° 33' N</span><span>NO FIXED ADDRESS</span><span>01 / 03</span></div>
+      <div class="orbit orbit-one"></div><div class="orbit orbit-two"></div>
+      <div class="hero-crosshair" aria-hidden="true">+</div>
+    </section>
+
+    <section class="intro section-pad" id="exhibition">
+      <div class="section-kicker mono"><span>01 — THE EXHIBITION</span><span>관람에는 순서가 없습니다</span></div>
+      <div class="intro-grid">
+        <h2>부재는<br>하나의 <em>형태</em>다.</h2>
+        <div class="intro-text">
+          <p>이 전시는 존재하지 않는 것을 재현하려 하지 않는다. 대신 사라짐이 남긴 압력, 기억이 표면에 만든 주름, 말해지지 않은 것의 윤곽을 관찰한다.</p>
+          <p>아래의 세 장면은 완성된 작품이 아니라 감각을 위한 장치다. 오래 바라보면 이미지가 아니라 바라보는 자신의 시간이 드러날지도 모른다.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="gallery" aria-label="세 개의 전시 작품">
+      <article class="artwork artwork-a" tabindex="0">
+        <div class="artwork-visual">
+          <div class="window-shape"><div class="window-light"></div></div>
+          <div class="dust dust-a"></div><div class="dust dust-b"></div><div class="dust dust-c"></div>
+          <span class="visual-caption mono">FIG. 01 / THE ROOM AFTER YOU</span>
+          <span class="visual-number">Ⅰ</span>
+        </div>
+        <div class="artwork-info">
+          <div><span class="mono work-type">공간 · 기억</span><h3>떠난 사람의 방</h3></div>
+          <p>사람은 떠났지만 빛은 아직<br>그 사람의 모양으로 들어온다.</p>
+          <button class="open-note" data-note="방은 비어 있다. 그러나 빛이 바닥에 닿는 방식은 어제와 다르다. 부재란 아무것도 없는 상태가 아니라, 이전의 존재가 공간에 남겨 놓은 편향일 수 있다.">작품 노트 <span>↗</span></button>
+        </div>
+      </article>
+
+      <article class="artwork artwork-b" tabindex="0">
+        <div class="artwork-visual">
+          <div class="water-field"><div class="water-line"></div><div class="water-line line-two"></div><div class="water-line line-three"></div></div>
+          <span class="visual-caption mono">FIG. 02 / AN UNFINISHED MEMORY</span>
+          <span class="visual-number">Ⅱ</span>
+        </div>
+        <div class="artwork-info">
+          <div><span class="mono work-type">시간 · 흔적</span><h3>기억의 수면</h3></div>
+          <p>기억은 과거를 보존하지 않는다.<br>현재의 표면에서 다시 흔들린다.</p>
+          <button class="open-note" data-note="기억은 저장된 장면의 정확한 재생이 아니다. 그것은 현재의 감정과 만나 매번 다른 파문을 만든다. 우리가 과거라고 부르는 것은 어쩌면 지금 여기에서 계속 편집되는 하나의 형식이다.">작품 노트 <span>↗</span></button>
+        </div>
+      </article>
+
+      <article class="artwork artwork-c" tabindex="0">
+        <div class="artwork-visual">
+          <div class="black-sun"></div><div class="horizon"></div>
+          <span class="visual-caption mono">FIG. 03 / THE DISTANCE OF SILENCE</span>
+          <span class="visual-number">Ⅲ</span>
+        </div>
+        <div class="artwork-info">
+          <div><span class="mono work-type">언어 · 침묵</span><h3>침묵의 거리</h3></div>
+          <p>말하지 않은 것은 사라지지 않는다.<br>다만 다른 감각으로 도착한다.</p>
+          <button class="open-note" data-note="침묵은 언어의 반대말일까, 아니면 언어가 아직 도달하지 못한 장소일까. 말하지 않음은 때로 회피이고, 때로는 어떤 것을 훼손하지 않으려는 가장 정교한 태도다.">작품 노트 <span>↗</span></button>
+        </div>
+      </article>
+    </section>
+
+    <section class="quote-section section-pad" id="essay">
+      <span class="mono section-kicker">02 — A FRAGMENT</span>
+      <blockquote>“우리가 잃어버린 것은<br>사물인가, 사물을 바라보던<br><em>우리의 방식</em>인가.”</blockquote>
+      <div class="quote-foot"><span class="mono">익명의 기록자</span><span class="mono">문장 001 — 미완</span></div>
+    </section>
+
+    <section class="essay-section section-pad">
+      <div class="essay-side mono">FIELD NOTES<br>001—003</div>
+      <div class="essay-body">
+        <h2>보는 일은<br>대상을 소유하는 일이 아니다.</h2>
+        <p>이미지를 본다는 것은 그것을 안다고 선언하는 일이 아니다. 오히려 시선은 대상과 나 사이에 놓인 거리를 드러낸다. 가까이 갈수록 보이지 않는 것이 생기고, 멀어질수록 비로소 드러나는 윤곽이 있다.</p>
+        <p>그러므로 이곳에서 작품은 해석의 정답을 제공하지 않는다. 관람자가 잠시 머물렀다는 사실, 그 짧은 시간이 자기 안에 남긴 미세한 변화가 전시의 일부가 된다.</p>
+        <div class="small-rule"></div>
+        <span class="mono essay-sign">END OF NOTE — NOT AN ENDING</span>
+      </div>
+    </section>
+
+    <section class="question-section" id="about">
+      <div class="question-mark">?</div>
+      <p class="mono">03 — YOUR TURN</p>
+      <h2>당신에게 남아 있는<br>가장 오래된 부재는 무엇인가.</h2>
+      <label class="answer-label" for="visitorThought">기록은 이 기기 안에만 머뭅니다.</label>
+      <textarea id="visitorThought" maxlength="180" placeholder="대답하지 않아도 좋습니다."></textarea>
+      <div class="question-bottom"><span class="mono" id="charCount">0 / 180</span><button id="keepThought">문장 보관하기 <span>↗</span></button></div>
+      <p class="saved-message" id="savedMessage" role="status" aria-live="polite"></p>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <a class="wordmark" href="#top">잔향<span> / AFTERIMAGE</span></a>
+    <p>이 웹사이트는 하나의 질문으로 이루어진 전시입니다.</p>
+    <span class="mono">© 2026 — OPEN ENDED</span>
+  </footer>
+
+  <dialog id="noteDialog">
+    <button class="dialog-close" id="closeDialog" aria-label="닫기">×</button>
+    <span class="mono dialog-label">ARTWORK NOTE</span>
+    <p id="dialogText"></p>
+  </dialog>
+  <script src="script.js"></script>
+</body>
+</html>
